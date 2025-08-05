@@ -14,7 +14,7 @@
 ---
 
 ## 📁 ディレクトリ構成
-
+```yaml
 ├── dist/ # 開発用出力
 ├── docs/ # 本番用出力
 ├── src/
@@ -34,10 +34,7 @@
 ├── webpack.dev.js
 ├── webpack.prod.js
 └── package.json
-
-yaml
-コピーする
-編集する
+```
 
 ---
 
@@ -57,18 +54,18 @@ npm run dev
 npm run build
 ```
 ## ⚙️ 技術スタック & ツール
-+Webpack 5
-+SCSS（sass-loader, css-loader, style-loader, MiniCssExtractPlugin）
-+Pug（pug-loader, html-webpack-plugin）
-+JSON 読み込みによる Pug 変数注入
-+開発用：webpack-dev-server
-+画像最適化：image-minimizer-webpack-plugin, imagemin-webp
-+本番ビルド時の圧縮：TerserPlugin, CssMinimizerPlugin
+- Webpack 5
+- SCSS（sass-loader, css-loader, style-loader, MiniCssExtractPlugin）
+- Pug（pug-loader, html-webpack-plugin）
+- JSON 読み込みによる Pug 変数注入
+- 開発用：webpack-dev-server
+- 画像最適化：image-minimizer-webpack-plugin, imagemin-webp
+- 本番ビルド時の圧縮：TerserPlugin, CssMinimizerPlugin
 
 ## 🔧 注意点
-+_layout.pug のように先頭が _ のファイルは自動的に出力対象から除外されます。
-+SCSS ローダーは webpack.common.js ではなく webpack.dev.js / webpack.prod.js に個別定義してください。
-+WebP は本番ビルド時にのみ生成されます。
+- _layout.pug のように先頭が _ のファイルは自動的に出力対象から除外されます。
+- SCSS ローダーは webpack.common.js ではなく webpack.dev.js / webpack.prod.js に個別定義してください。
+- WebP は本番ビルド時にのみ生成されます。
 
 ## 🧪 テスト
 以下のコマンドで出力を確認できます：
@@ -77,5 +74,3 @@ npm run build
 npm run dev    # http://localhost:8080 にアクセス
 npm run build  # docs/ フォルダ内を確認
 ```
-## 📝 ライセンス
-MIT
